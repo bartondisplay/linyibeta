@@ -2,12 +2,11 @@
 {"dg-publish":true,"permalink":"/database/8-lore/religions-in-the-linyi-beta-sector/","dg-note-properties":{}}
 ---
 
-
 # Religions in the Linyi Beta sector
 
-![Screenshot 2026-11-13 at 15.45.49.png\|512](/img/user/Screenshot%202026-11-13%20at%2015.45.49.png)
+![Screenshot 2026-11-13 at 15.45.49.png\|512](/img/user/z-sort/Screenshot%202026-11-13%20at%2015.45.49.png)
 
-The peoples of Linyi Beta worship an abundance of Gods and follow different principles. Naturally, not all of the Gods are listed here. We make an effort to catalogue those most common.
+The peoples of Linyi Beta worship an abundance of Gods and follow different principles. Naturally, not all of them are listed here. We do try to make an effort to catalogue those most common.
 
 ## List of Gods and their Principles
 

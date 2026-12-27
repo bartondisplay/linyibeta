@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/database/cultures/","dg-note-properties":{}}
 ---
 
-[[Database/Linyi Beta\|Linyi Beta]] houses many cultures of a diverse variety. Humanity's sprawl in [[The Second Age\|The Second Age]] made it so that [[Database/5 - Flora & Fauna/Human\|Humans]] are everywhere. This list will therefore be far beyond complete, but we have aimed to give a concise overview of the major cultures currently known to us. [[Database/3 - Anthropology/Backwater Cultures\|Backwater Cultures]] are grouped together for the sake of convenient categorisation.
+[[Database/Linyi Beta\|Linyi Beta]] houses many cultures of a diverse variety. Humanity's sprawl in [[z-sort/The Second Age\|The Second Age]] made it so that [[Database/5 - Flora & Fauna/Human\|Humans]] are everywhere. This list will therefore be far beyond complete, but we have aimed to give a concise overview of the major cultures currently known to us. [[Database/3 - Anthropology/Backwater Cultures\|Backwater Cultures]] are grouped together for the sake of convenient categorisation.
 
 ## Major Cultures
 
 #### [[Database/0 - Factions & Subfactions/Jinzhou Empire/Jinzhou Empire\|Jinzhou Empire]]
 
-_The Jinzhou Empire was the ever dominant ruler of the Linyi Beta sector. Historically sprung off from ancient Chinese settlers. Under the oversight of the Empire, other Arabic and European settlers were allowed to remain as long as they complied with the terms of the Empire. Due to the catastrophe of the [[The Scream\|Scream]], the Empire's reach and influence was annihilated, yet they managed to rebuild swiftly and efficiently- regardless of the struggles they faced._ _Up until recently, it seemed as tho they would regain their position as the sector's rulers. That is until the formerly unknown Turov Federatsija engaged them in a war in the least likely way possible. What is to come for the Jinzhou Empire, will they be able to recover their strength, and what goes on below the surface of the Empire's facade?_
+_The Jinzhou Empire was the ever dominant ruler of the Linyi Beta sector. Historically sprung off from ancient Chinese settlers. Under the oversight of the Empire, other Arabic and European settlers were allowed to remain as long as they complied with the terms of the Empire. Due to the catastrophe of the [[z-sort/The Scream\|Scream]], the Empire's reach and influence was annihilated, yet they managed to rebuild swiftly and efficiently- regardless of the struggles they faced._ _Up until recently, it seemed as tho they would regain their position as the sector's rulers. That is until the formerly unknown Turov Federatsija engaged them in a war in the least likely way possible. What is to come for the Jinzhou Empire, will they be able to recover their strength, and what goes on below the surface of the Empire's facade?_
 
 ![Jinzhou Banner.png](/img/user/Images/Jinzhou%20Banner.png)
 

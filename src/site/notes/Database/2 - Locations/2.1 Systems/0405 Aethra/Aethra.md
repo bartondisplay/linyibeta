@@ -21,7 +21,7 @@
 
 | Name                       | Description                                                          |
 | -------------------------- | -------------------------------------------------------------------- |
-| [[Database/2 - Locations/2.1 Systems/0405 Aethra/Bayron\|Bayron]]                 | [[Worlds#Core Worlds\|Core World]], Hycean planet, trade hub.        |
+| [[Database/2 - Locations/2.1 Systems/0405 Aethra/Bayron\|Bayron]]                 | [[z-sort/Worlds#Core Worlds\|Core World]], Hycean planet, trade hub.        |
 | [[Database/2 - Locations/2.1 Systems/0405 Aethra/Warpheart Astrastation\|Warpheart Astrastation]] | [[Database/Space Stations#Starports\|Starport]], secure site, pleasure barge. |
 | [[Database/2 - Locations/2.1 Systems/0405 Aethra/006 Stantar's Rift\|006 Stantar's Rift]]     | Asteroid field and [[Database/0 - Factions & Subfactions/Trader Unions/Dark Child Tribe\|Dark Child]] compound.        |
 | [[Database/2 - Locations/2.1 Systems/0405 Aethra/Aethra Dead Gate\|Aethra Dead Gate]]       | Giant relic of the past.                                             |

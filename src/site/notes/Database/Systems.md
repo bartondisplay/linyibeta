@@ -11,7 +11,7 @@ Hexes are used to divide the map into a logical map in order for humans to under
 [[Database/2 - Locations/2.1 Systems/0201 Taiyuan 太原/0201 Taiyuan 太原\|0201 Taiyuan 太原]]
 [[Database/2 - Locations/2.1 Systems/0202 Jinzhou 津州/0202 Jinzhou 津州\|0202 Jinzhou 津州]]
 [[Database/2 - Locations/2.1 Systems/0204 Dà Lán 大蓝/0204 Dà Lán 大蓝\|0204 Dà Lán 大蓝]] 
-[[Database/2 - Locations/2.1 Systems/0205 Arnora/0205 Arnora\|0205 Arnora]] 
+[[Database/2 - Locations/2.1 Systems/0205 Arnora/Arnora\|Database/2 - Locations/2.1 Systems/0205 Arnora/Arnora]] 
 [[Database/2 - Locations/2.1 Systems/0208 Billa-Thver/0208 Billa-Thver\|0208 Billa-Thver]]  
 [[Database/2 - Locations/2.1 Systems/0300 Kiran 岐然/0300 Kiran 岐然\|0300 Kiran 岐然]] 
 [[Database/2 - Locations/2.1 Systems/0303 Xiāo-Lán 小蓝/0303 Xiāo-Lán 小蓝\|0303 Xiāo-Lán 小蓝]]
