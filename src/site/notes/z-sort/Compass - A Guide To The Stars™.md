@@ -16,6 +16,6 @@ Starting out: do you want to know more about...
 
 1. [[Database/Linyi Beta\|Linyi Beta]]
 2. [[Database/Systems\|Systems]]
-3. [[z-sort/Worlds\|Worlds]]
+3. [[Database/8 - Lore/Worlds\|Worlds]]
 4. [[Database/Cultures\|Cultures]]
 5. [[Database/Space Stations\|Space Stations]]
